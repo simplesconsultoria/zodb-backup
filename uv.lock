@@ -1263,7 +1263,7 @@ wheels = [
 
 [[package]]
 name = "zodb"
-version = "6.4"
+version = "6.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "btrees" },
@@ -1274,9 +1274,9 @@ dependencies = [
     { name = "zodbpickle" },
     { name = "zope-interface" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/68/2c/cf2661cf12fb8a8fc326d0d9f4663c109c9f1184afd9a68f637e762205bf/zodb-6.4.tar.gz", hash = "sha256:bdc5de730bdc624d1eee0d53d66ad80d58f393080cab5c96e5d7ffeee5dba341", size = 532048, upload-time = "2026-10-12T07:25:12.789Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/6f/a7/456999d339b4d203eeac20d84d16db2c7376d31441ea92074eb6808f1490/zodb-6.5.tar.gz", hash = "sha256:38866d1166ba00e78cbb041f6887c962c2f1f07bbfed4b9ca6f341608db0495f", size = 532580, upload-time = "2026-12-14T08:15:16.29Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/25/90/a5349b6bdbaa02548ef730f2a91620bc5a663cce5567db90a7811c78f377/zodb-6.4-py3-none-any.whl", hash = "sha256:130020c9048e8a28f025a7b88787bbdbd2eabda7ced5de8dd8d0b28886ed61f7", size = 420336, upload-time = "2026-10-12T07:25:11.023Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/0c/9320bcda3b8165a2b455498cccf1a54fe1936bcdd6e3198567b8d3e71145/zodb-6.5-py3-none-any.whl", hash = "sha256:e859c337e6e042d753c3bd1e6e1d37a27e7329809e8934d287b718b08a773c9e", size = 420826, upload-time = "2026-12-14T08:15:14.93Z" },
 ]
 
 [[package]]
